@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>コト録 第三者ライセンス</title>
+<style>
+:root { color-scheme: light dark; }
+body {
+  margin: 0 auto; padding: 24px 20px 64px; max-width: 760px;
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", sans-serif;
+  line-height: 1.8; font-size: 16px;
+}
+h1 { font-size: 1.5rem; margin-bottom: 0.2em; }
+h2 { font-size: 1.15rem; margin-top: 2em; color: #0066ff; }
+h3 { font-size: 1rem; margin-top: 1.4em; }
+ul { padding-left: 1.2em; }
+li { margin: 0.2em 0; }
+code, pre { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.85em; }
+pre { padding: 12px; overflow-x: auto; background: rgba(127,127,127,0.12); border-radius: 8px; }
+table { border-collapse: collapse; width: 100%; font-size: 0.9em; }
+th, td { border: 1px solid rgba(127,127,127,0.4); padding: 6px 8px; text-align: left; }
+nav { margin-bottom: 2em; font-size: 0.9em; }
+nav a { margin-right: 1em; }
+footer { margin-top: 3em; font-size: 0.85em; opacity: 0.7; }
+</style>
+</head>
+<body>
+<nav><a href="./index.html">ホーム</a><a href="./privacy.html">プライバシーポリシー</a><a href="./terms.html">利用規約</a><a href="./support.html">使い方</a><a href="./licenses.html">ライセンス</a><a href="./index-en.html">English</a></nav>
+<h1>第三者ソフトウェア・AIモデルのライセンス</h1>
+<p>コト録は、以下のソフトウェアおよびAIモデルを利用しています。各権利者の著作権表示およびライセンス条項を以下に掲載します。</p>
+<h2>AIモデル（ローカルAI）</h2>
+<p>ローカルAIで使用するモデルは、利用者の操作によりHugging Faceからダウンロードされます。モデルはコト録に同梱されていません。</p>
+<h3>Qwen3 4B Instruct 2507（mlx-community/Qwen3-4B-Instruct-2507-4bit）</h3>
+<ul>
+<li>開発者：Alibaba Cloud（Qwenチーム）</li>
+<li>ライセンス：Apache License 2.0</li>
+<li>元モデル：Qwen/Qwen3-4B-Instruct-2507</li>
+<li>量子化：mlx-community</li>
+</ul>
+<h3>Qwen3 1.7B（mlx-community/Qwen3-1.7B-4bit）</h3>
+<ul>
+<li>開発者：Alibaba Cloud（Qwenチーム）</li>
+<li>ライセンス：Apache License 2.0</li>
+<li>元モデル：Qwen/Qwen3-1.7B</li>
+<li>量子化：mlx-community</li>
+</ul>
+<h3>Gemma 3 4B IT（mlx-community/gemma-3-4b-it-qat-4bit）</h3>
+<ul>
+<li>開発者：Google LLC</li>
+<li>ライセンス：Gemma Terms of Use（<a href="https://ai.google.dev/gemma/terms）">https://ai.google.dev/gemma/terms）</a></li>
+<li>禁止用途：Gemma Prohibited Use Policy（<a href="https://ai.google.dev/gemma/prohibited_use_policy）">https://ai.google.dev/gemma/prohibited_use_policy）</a></li>
+<li>元モデル：google/gemma-3-4b-it-qat-q4_0-unquantized</li>
+<li>量子化：mlx-community</li>
+</ul>
+<p>Gemmaは、Googleが定める利用条件および禁止用途の方針に従って使用する必要があります。Gemma is provided under and subject to the Gemma Terms of Use found at ai.google.dev/gemma/terms.</p>
+<h3>利用者が指定したモデル</h3>
+<p>利用者が「カスタム」として指定したHugging Faceリポジトリのモデルには、当該モデルの権利者が定めるライセンスが適用されます。利用者は、指定したモデルのライセンスを自ら確認する責任を負います。</p>
+<h2>ソフトウェアライブラリ</h2>
+<table>
+<tr><th>ライブラリ</th><th>バージョン</th><th>ライセンス</th><th>著作権者</th></tr>
+<tr><td>FluidAudio</td><td>0.15.5</td><td>Apache License 2.0</td><td>FluidInference contributors</td></tr>
+<tr><td>mlx-swift</td><td>0.31.6</td><td>MIT License</td><td>ml-explore</td></tr>
+<tr><td>mlx-swift-lm</td><td>3.31.4</td><td>MIT License</td><td>ml-explore</td></tr>
+<tr><td>swift-huggingface</td><td>0.9.0</td><td>Apache License 2.0</td><td>Hugging Face SAS</td></tr>
+<tr><td>swift-transformers</td><td>1.3.3</td><td>Apache License 2.0</td><td>Hugging Face SAS</td></tr>
+<tr><td>swift-jinja</td><td>2.4.1</td><td>Apache License 2.0</td><td>Hugging Face SAS</td></tr>
+<tr><td>EventSource</td><td>1.4.1</td><td>MIT License</td><td>Mattt</td></tr>
+<tr><td>ZIPFoundation</td><td>0.9.20</td><td>MIT License</td><td>Thomas Zoechling</td></tr>
+<tr><td>yyjson</td><td>0.12.0</td><td>MIT License</td><td>YaoYuan</td></tr>
+<tr><td>swift-argument-parser</td><td>1.8.2</td><td>Apache License 2.0</td><td>Apple Inc.</td></tr>
+<tr><td>swift-asn1</td><td>1.7.1</td><td>Apache License 2.0</td><td>Apple Inc.</td></tr>
+<tr><td>swift-atomics</td><td>1.3.1</td><td>Apache License 2.0</td><td>Apple Inc.</td></tr>
+<tr><td>swift-collections</td><td>1.6.0</td><td>Apache License 2.0</td><td>Apple Inc.</td></tr>
+<tr><td>swift-crypto</td><td>4.5.1</td><td>Apache License 2.0</td><td>Apple Inc.</td></tr>
+<tr><td>swift-nio</td><td>2.101.3</td><td>Apache License 2.0</td><td>Apple Inc.</td></tr>
+<tr><td>swift-numerics</td><td>1.1.1</td><td>Apache License 2.0</td><td>Apple Inc.</td></tr>
+<tr><td>swift-syntax</td><td>603.0.2</td><td>Apache License 2.0</td><td>Apple Inc.</td></tr>
+<tr><td>swift-system</td><td>1.7.4</td><td>Apache License 2.0</td><td>Apple Inc.</td></tr>
+</table>
+<p>Apple Inc. および swiftlang が公開するパッケージには、Apache License 2.0 に Runtime Library Exception を付した条項が適用されます。</p>
+<p>swift-crypto には、BoringSSL に由来するコードが含まれており、当該部分には BoringSSL のライセンス（OpenSSL License / ISC License 等）が適用されます。詳細は同パッケージの NOTICE.txt をご確認ください。</p>
+<h2>MIT License</h2>
+<p>以下のライブラリに適用されます：mlx-swift（Copyright (c) 2023 ml-explore）、mlx-swift-lm（Copyright (c) 2024 ml-explore）、EventSource（Copyright 2025 Mattt）、ZIPFoundation（Copyright (c) 2017-2026 Thomas Zoechling）、yyjson（Copyright (c) 2020 YaoYuan）。</p>
+<pre>
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+</pre>
+<h2>Apache License 2.0</h2>
+<p>以下のライブラリおよびモデルに適用されます：FluidAudio、swift-huggingface、swift-transformers、swift-jinja、Apple Inc. および swiftlang の各パッケージ、Qwen3 各モデル。</p>
+<p>ライセンス全文：<a href="https://www.apache.org/licenses/LICENSE-2.0">https://www.apache.org/licenses/LICENSE-2.0</a></p>
+<pre>
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+</pre>
+<p>Apache License 2.0 の第4条(d)に基づき、各パッケージのNOTICEファイルに記載された帰属表示は、それぞれの配布元（上記リポジトリ）に含まれるNOTICEファイルをご参照ください。</p>
+<h2>Appleのフレームワーク</h2>
+<p>コト録は、Appleが提供するSpeech、AVFoundation、Foundation Models等のフレームワークを使用しています。これらにはAppleのソフトウェア使用許諾契約が適用されます。</p>
+<footer>提供者: 櫻木雅哉 ／ お問い合わせは<a href="https://forms.gle/LJmisgXbULv2QN4k8">お問い合わせフォーム</a>より。</footer>
+</body>
+</html>

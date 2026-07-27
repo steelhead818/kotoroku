@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KotoRoku Privacy Policy</title>
+<style>
+:root { color-scheme: light dark; }
+body {
+  margin: 0 auto; padding: 24px 20px 64px; max-width: 760px;
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", sans-serif;
+  line-height: 1.8; font-size: 16px;
+}
+h1 { font-size: 1.5rem; margin-bottom: 0.2em; }
+h2 { font-size: 1.15rem; margin-top: 2em; color: #0066ff; }
+h3 { font-size: 1rem; margin-top: 1.4em; }
+ul { padding-left: 1.2em; }
+li { margin: 0.2em 0; }
+code, pre { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.85em; }
+pre { padding: 12px; overflow-x: auto; background: rgba(127,127,127,0.12); border-radius: 8px; }
+table { border-collapse: collapse; width: 100%; font-size: 0.9em; }
+th, td { border: 1px solid rgba(127,127,127,0.4); padding: 6px 8px; text-align: left; }
+nav { margin-bottom: 2em; font-size: 0.9em; }
+nav a { margin-right: 1em; }
+footer { margin-top: 3em; font-size: 0.85em; opacity: 0.7; }
+</style>
+</head>
+<body>
+<nav><a href="./index-en.html">Home</a><a href="./privacy-en.html">Privacy Policy</a><a href="./terms-en.html">Terms of Use</a><a href="./support-en.html">Support</a><a href="./licenses-en.html">Licenses</a><a href="./index.html">日本語</a></nav>
+<h1>KotoRoku Privacy Policy</h1>
+<p>Effective date: July 27, 2026</p>
+<p>Last updated: July 27, 2026</p>
+<p>Masaya Sakuragi, an individual developer (the "Provider"), sets out below how user information is handled in "KotoRoku" (the "App"), an application for iPhone and iPad.</p>
+<h2>1. Basic policy</h2>
+<p>The App supports recording, transcription, summarization, and minutes creation for meetings and other conversations.</p>
+<p>The Provider does not operate any server that receives or stores meeting data. The App never sends meeting audio, transcripts, or minutes to the Provider.</p>
+<p>Recording starts only when you perform the record action. The App does not start recording automatically upon detecting sound. While recording, that fact is shown on screen.</p>
+<p>Transcription is performed on your device using Apple's speech recognition.</p>
+<p>You choose one of three ways for summaries and minutes to be produced. Whether meeting data leaves your device, and where it goes, depends on your choice.</p>
+<p>1. On-device (Apple's on-device AI)</p>
+<p>2. Local AI (a model downloaded to your device)</p>
+<p>3. Cloud AI (the API of an AI provider you select)</p>
+<h2>2. Information the App handles</h2>
+<p>The App may handle the following information in order to provide its functions.</p>
+<p>1. Audio recordings of meetings and other conversations</p>
+<p>2. Transcripts created from the audio</p>
+<p>3. Meeting title, location, participant names, speaker information, and other information you enter</p>
+<p>4. Summaries, agenda items, decisions, and other minutes data</p>
+<p>5. Settings such as the AI type, AI model, number of speakers, and voice detection level you selected</p>
+<p>6. The endpoint URL and model ID of a custom AI you configured</p>
+<p>7. API keys and other credentials you entered</p>
+<p>8. The location of the destination folder you selected and access rights to that folder</p>
+<p>9. The minutes-generation instruction text you edited (custom instructions)</p>
+<p>10. Processing-state records used to recover incomplete recordings</p>
+<p>11. Statistics provided by Apple, such as number of users, installs, and crash reports</p>
+<p>12. Information you submit through the contact form</p>
+<p>The App does not require account registration. The App does not display advertising and does not track users.</p>
+<h2>3. Purposes of use</h2>
+<p>Information handled by the App is used for the following purposes.</p>
+<p>1. Recording and storing audio</p>
+<p>2. Transcribing audio</p>
+<p>3. Summarizing meeting content and creating minutes</p>
+<p>4. Exporting and sharing files in the format and location you specify</p>
+<p>5. Recovering recordings or processing that did not complete</p>
+<p>6. Fixing defects, improving quality, and understanding usage of the App</p>
+<p>7. Responding to your inquiries</p>
+<p>The Provider does not use meeting data for advertising, user profiling, or training AI models of its own.</p>
+<h2>4. On-device processing (on-device AI and local AI)</h2>
+<p>If you select on-device or local AI, meeting data is processed on your device and is not sent outside the device for summarization or minutes creation.</p>
+<p>On-device processing uses the AI features Apple provides on the device. This processing is completed on the device.</p>
+<p>Local AI uses a model you select (Qwen3, Gemma 3, or a model you specify) that is downloaded to your device. Downloading a model involves communication with the model distribution site (Hugging Face). This communication does not include meeting audio, transcripts, or minutes.</p>
+<p>Models used for local AI are subject to the licenses and conditions of use (including prohibited uses) set by their respective rights holders. The applicable licenses are listed in the "Info" tab of the App.</p>
+<p>Communication that does not include meeting data may also occur, for example to obtain models, to use Apple services, or to update the App.</p>
+<h2>5. Transmission to cloud AI</h2>
+<p>If you select a cloud AI service and run minutes generation, the following information is sent directly from your device to the cloud AI you selected.</p>
+<ul>
+<li>The full transcript</li>
+<li>The meeting title, location, and participant names you entered</li>
+<li>Speaker attribution for each utterance</li>
+<li>The minutes-generation instruction text you edited (custom instructions)</li>
+<li>Your API key, for authentication</li>
+</ul>
+<p>The recorded audio file itself is not sent to the cloud AI.</p>
+<p>This information is sent from your device directly to the AI provider, without passing through any server of the Provider. It is sent only when you have selected a cloud AI and run generation.</p>
+<p>The cloud AI services available in the App are as follows.</p>
+<ul>
+<li>Gemini API provided by Google</li>
+<li>API provided by OpenAI (ChatGPT)</li>
+<li>Claude API provided by Anthropic</li>
+<li>API provided by DeepSeek</li>
+<li>A custom AI whose endpoint URL you specify</li>
+</ul>
+<p>Storage, use, AI training, human review, processing countries, and deletion methods at each cloud AI are governed by that provider's current terms and privacy policy.</p>
+<ul>
+<li>Google: <a href="https://ai.google.dev/gemini-api/terms">Gemini API Additional Terms of Service</a></li>
+<li>OpenAI: <a href="https://platform.openai.com/docs/models/default-usage-policies-by-endpoint">API data usage policies</a></li>
+<li>Anthropic: <a href="https://privacy.anthropic.com/">Privacy Center</a></li>
+<li>DeepSeek: <a href="https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html">Privacy Policy</a></li>
+<li>Custom AI: the terms set by the operator of the destination you specify</li>
+</ul>
+<p>Before sending to a cloud AI, the App displays the provider name, the destination host name, and the types of information to be sent, and obtains your consent. You can withdraw consent at any time from the "AI" tab. If you change the destination, consent is obtained again.</p>
+<h2>6. AI training and human review</h2>
+<p>The Provider does not use meeting data or generated results to train AI models of its own, and the Provider does not review the content of meeting data.</p>
+<p>Whether a cloud AI provider uses input data or generated results for AI training, quality improvement, safety review, or other purposes depends on the service, whether it is a free or paid tier, the contract, and account settings. On free tiers, inputs and outputs may be used to improve the service and may be reviewed by the provider's personnel.</p>
+<p>Employees, contractors, or others engaged by a cloud AI provider may review input data or generated results for safety review, quality control, legal compliance, or other purposes.</p>
+<p>On the cloud AI selection screen, the App displays notes on each provider's data handling (whether data is used for training, retention, processing countries, age requirements, and similar). Please review the provider's current terms before selecting a cloud AI.</p>
+<h2>7. Connecting to a custom AI</h2>
+<p>For a custom AI on the internet or otherwise outside your local network, the App permits HTTPS connections only.</p>
+<p>HTTP connections are permitted only for destinations that the App determines to be the device itself or within the local network. In addition, the App rejects the following.</p>
+<ul>
+<li>An endpoint URL that contains a user name or password</li>
+<li>An HTTP connection whose URL contains a query or fragment</li>
+<li>A host name given as a numeric IP address that cannot be determined to be in a local range</li>
+<li>A redirect target that does not meet the criteria above</li>
+</ul>
+<p>HTTP traffic is not encrypted and may be intercepted or altered by third parties on the same network. When an unencrypted destination is used, the App shows that fact and the host name before sending. Use HTTP connections only on local networks and destinations you trust.</p>
+<p>When you use a custom AI, the handling of data, retention period, processing country, use for AI training, and human review are determined by the operator of the destination you specify. The Provider does not control or guarantee how that operator handles information.</p>
+<h2>8. Handling of API keys</h2>
+<p>API keys and other credentials you enter are used to authenticate and connect to the corresponding AI service.</p>
+<p>API keys are stored in the device keychain (the credential storage provided by iOS). They are not included in ordinary settings (UserDefaults), logs, exported files, or device backups.</p>
+<p>The Provider does not send or store API keys on any server of its own. API keys are not sent to third parties except as required to authenticate with the corresponding AI service. API keys are never sent over unencrypted HTTP connections.</p>
+<p>You are responsible for managing your API keys in accordance with the conditions set by their issuer.</p>
+<h2>9. Storage and deletion inside the App</h2>
+<p>The App stores recorded audio in a private storage area on your device. This audio is retained on the device as the original even after minutes have been created. Minutes that are created are also saved in the private storage area. This is so that a recording is not lost if export or sharing fails, or if the App terminates abnormally.</p>
+<p>If a recording or its processing does not complete normally, the App presents it as a recovery candidate at the next launch and offers you the choice to recover or discard it. If you choose to discard, the audio is deleted from the private storage area. A discarded recording cannot be restored.</p>
+<p>Audio in the private storage area is deleted automatically after one week by default. You can change this period in the "Info" tab (right after minutes are created / after 1 week / after 1 month / never). Minutes are not subject to automatic deletion.</p>
+<p>Recordings and minutes retained in the private storage area can be reviewed, played back, and deleted from the "Info" tab of the App. You can also transcribe a stored recording again to recreate its minutes.</p>
+<p>Temporary files created for processing, sharing, or file creation (document files, audio for re-transcription, and similar) are deleted after they have served their purpose. If deletion does not complete because of abnormal termination of the device or App, operating system behavior, or other circumstances, temporary files older than a certain period are deleted at the next launch.</p>
+<p>Deleting the App from your device deletes all data stored in the private storage area, including recordings, minutes, settings, and API keys.</p>
+<h2>10. Files you export</h2>
+<p>The following information you export as files is saved to the destination folder you specify.</p>
+<ul>
+<li>Minutes document files</li>
+<li>Audio files, if "Also export audio" is enabled</li>
+</ul>
+<p>These exported files are not deleted automatically by the App. You can delete them directly from the destination, or from the file list in the "Info" tab. The file list shows only files inside the folder that the App creates within your destination folder.</p>
+<p>If exported files are saved to iCloud Drive or another cloud storage service, the terms and privacy policy of that storage provider apply. Files sent using the share function are handled by the destination service and the recipient.</p>
+<h2>11. Limits of deleting data on your device</h2>
+<p>Deleting the App or data on your device does not necessarily delete the following.</p>
+<p>1. Information contained in device or cloud storage backups</p>
+<p>2. Files you copied or shared elsewhere</p>
+<p>3. Information retained by cloud AI providers under their terms</p>
+<p>4. Information retained by the operator of a custom AI</p>
+<p>To have information held by a cloud AI provider deleted, you must follow the procedure set by that provider.</p>
+<p>Because the Provider does not hold meeting data, the Provider cannot view, correct, or delete such data on behalf of a cloud AI provider.</p>
+<h2>12. Countries or regions of processing and storage</h2>
+<p>Files you export are saved to the device, folder, or cloud storage you select.</p>
+<p>When you use on-device or local AI, meeting data is processed on your device.</p>
+<p>When you use a cloud AI, meeting data may be processed or stored on servers outside Japan used by that AI provider. For specific countries or regions, please review the provider's current terms and privacy policy.</p>
+<p>For a custom AI, the countries of processing and storage are determined by the operator of the destination you specify.</p>
+<h2>13. Statistics provided by Apple</h2>
+<p>The Provider may use statistics provided by Apple, such as number of users, installs, usage, and crash reports, to improve the App and investigate defects.</p>
+<p>The Provider does not use this information to identify a particular user or the content of a particular meeting.</p>
+<p>The Provider does not collect meeting audio, transcripts, or minutes for usage analysis. The App does not obtain advertising identifiers or perform any tracking.</p>
+<h2>14. Contact form</h2>
+<p>Inquiries about the App are accepted through the following form.</p>
+<p>Contact form: <a href="https://forms.gle/EyrPEwhZBkD3KdHo6">https://forms.gle/EyrPEwhZBkD3KdHo6</a></p>
+<p>The contact form is provided by Google Forms (Google LLC). Information you enter is transmitted to and stored on Google's servers, and Google's privacy policy applies to it.</p>
+<p>The form opens in Safari or another external browser. The form is never displayed inside the App, and the App never sends meeting data to the form automatically.</p>
+<p>Please do not include meeting audio, transcripts, minutes, API keys, or other confidential information in your inquiry.</p>
+<h2>15. Security measures</h2>
+<p>The Provider endeavors to take reasonable security measures to prevent leakage, loss, damage, and unauthorized access with respect to information handled by the App.</p>
+<p>Meeting data is stored in the App's private storage area on the device and is isolated from other apps by the protections of iOS. API keys are stored in the device keychain.</p>
+<p>HTTPS is used in principle for external connections over the internet. HTTP connections may be used only when you connect to a custom AI on your local network.</p>
+<p>No guarantee of complete security can be given for internet communication or electronic storage.</p>
+<h2>16. Changes to this Policy</h2>
+<p>The Provider may change this Policy in response to changes in law, the functions of the App, the AI services used, or other circumstances.</p>
+<p>For significant changes, the Provider will notify users within the App or by another appropriate method.</p>
+<p>The revised Policy applies from the date it is posted in the App or on a web page designated by the Provider, or from another effective date specified.</p>
+<p>The latest version of this Policy is published on the following web page.</p>
+<p><a href="https://steelhead818.github.io/kotoroku/privacy-en.html">https://steelhead818.github.io/kotoroku/privacy-en.html</a></p>
+<h2>17. Contact</h2>
+<p>Provider: Masaya Sakuragi, individual developer</p>
+<p>Contact form: <a href="https://forms.gle/EyrPEwhZBkD3KdHo6">https://forms.gle/EyrPEwhZBkD3KdHo6</a></p>
+<p>End of Policy</p>
+<footer>Provider: Masaya Sakuragi — For inquiries, use the <a href="https://forms.gle/EyrPEwhZBkD3KdHo6">contact form</a>.</footer>
+</body>
+</html>

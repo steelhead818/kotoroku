@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KotoRoku Support</title>
+<style>
+:root { color-scheme: light dark; }
+body {
+  margin: 0 auto; padding: 24px 20px 64px; max-width: 760px;
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", sans-serif;
+  line-height: 1.8; font-size: 16px;
+}
+h1 { font-size: 1.5rem; margin-bottom: 0.2em; }
+h2 { font-size: 1.15rem; margin-top: 2em; color: #0066ff; }
+h3 { font-size: 1rem; margin-top: 1.4em; }
+ul { padding-left: 1.2em; }
+li { margin: 0.2em 0; }
+code, pre { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.85em; }
+pre { padding: 12px; overflow-x: auto; background: rgba(127,127,127,0.12); border-radius: 8px; }
+table { border-collapse: collapse; width: 100%; font-size: 0.9em; }
+th, td { border: 1px solid rgba(127,127,127,0.4); padding: 6px 8px; text-align: left; }
+nav { margin-bottom: 2em; font-size: 0.9em; }
+nav a { margin-right: 1em; }
+footer { margin-top: 3em; font-size: 0.85em; opacity: 0.7; }
+</style>
+</head>
+<body>
+<nav><a href="./index-en.html">Home</a><a href="./privacy-en.html">Privacy Policy</a><a href="./terms-en.html">Terms of Use</a><a href="./support-en.html">Support</a><a href="./licenses-en.html">Licenses</a><a href="./index.html">日本語</a></nav>
+<h1>KotoRoku User Guide</h1>
+<p>KotoRoku records meeting audio, transcribes it on your device, and creates minutes. You operate it through the four tabs at the bottom of the screen.</p>
+<h2>Before you start</h2>
+<ul>
+<li>Recording starts only when you tap "Start recording". It never starts automatically upon detecting sound.</li>
+<li>It is your responsibility to inform participants that you are recording and to obtain their consent (Terms of Use, Article 4).</li>
+<li>Transcription runs on your device. Whether meeting data leaves the device depends on the summarization method you choose.</li>
+<li>Recorded audio stays in the App as the original even after minutes are created, and is deleted automatically after one week by default (you can change this in the Info tab). A discarded recording cannot be restored.</li>
+</ul>
+<h2>Home tab</h2>
+<h3>Start recording</h3>
+<p>Tap to begin recording. Recording never starts automatically upon detecting sound. Notifying participants and obtaining consent is your responsibility.</p>
+<h3>Stop</h3>
+<p>Ends the recording and moves on to organizing the transcript. It takes a moment before the basic information dialog appears.</p>
+<h3>Status</h3>
+<p>Shows "Preparing", "Waiting for audio", "Recording", "Stopping", or "Paused". While audio is being recorded, "Recording" is always shown.</p>
+<h3>Input level meter</h3>
+<p>Shows the level your microphone is picking up. When the level exceeds the threshold, the silence timer is reset. Adjust the threshold in the Sound tab.</p>
+<h3>Silence timer</h3>
+<p>Recording stops automatically after a period of silence. Long pauses in a meeting can stop it unintentionally.</p>
+<h3>Combined panel</h3>
+<p>Shows the live transcript while recording, and the minutes once they are generated. Transcript text changes until it is finalized.</p>
+<h3>Basic information dialog</h3>
+<p>Enter the title, location, and participants, then tap "Generate" to create the minutes. If you cancel, you are asked whether to discard the recording. A discarded recording cannot be restored.</p>
+<h3>Regenerate</h3>
+<p>Recreates the minutes with different basic information. If you use a cloud AI, each generation incurs AI usage fees.</p>
+<h3>Share</h3>
+<p>Shares the minutes document and, depending on your setting, the audio. How the recipient handles them is your responsibility.</p>
+<h3>Recovery banner</h3>
+<p>Lets you recover a recording that ended abnormally last time. It cannot be used while recording or processing. Entries whose contents cannot be interpreted are shown in a state where they can be neither recovered nor discarded, as a safety measure.</p>
+<h2>AI tab</h2>
+<h3>Summarization engine</h3>
+<p>Choose "On-device", "Local AI", or "Cloud AI". If you choose a cloud AI, the full transcript is sent to the AI provider you selected.</p>
+<h3>On-device</h3>
+<p>A concise version produced by Apple's on-device AI. Nothing is sent externally. Location and participants are not inferred and are recorded as "unknown".</p>
+<h3>Local AI</h3>
+<p>Processing with Qwen3 or Gemma 3 on your device. Nothing is sent externally. Models are 1–3 GB, so downloading over Wi-Fi is recommended. This option is hidden on devices with limited memory.</p>
+<h3>Cloud AI</h3>
+<p>Choose Gemini, ChatGPT, Claude, DeepSeek, or Custom. Retention periods and training-use conditions differ by provider. Be sure to read the notes on the selection screen. The recorded audio file itself is not sent.</p>
+<h3>API key</h3>
+<p>Stored in the device keychain. API keys are never sent over unencrypted HTTP connections.</p>
+<h3>Custom AI</h3>
+<p>Specify the endpoint URL and model ID. External URLs must use HTTPS. HTTP is limited to destinations on your local network. Because their data handling cannot be verified, do not send confidential information.</p>
+<h3>Custom instructions</h3>
+<p>Lets you edit the instruction text used for minutes generation. It does not apply to on-device or local AI.</p>
+<h3>Re-transcribe after stopping</h3>
+<p>Fills in gaps from the recorded file. Processing takes longer.</p>
+<h2>Sound tab</h2>
+<h3>Microphone device</h3>
+<p>Selects the microphone to use. Switching during a meeting can disrupt the recording.</p>
+<h3>Refresh microphone list</h3>
+<p>Tap after connecting a Bluetooth device or similar.</p>
+<h3>Number of speakers</h3>
+<p>Specifying it when known improves accuracy. With the built-in microphone, reverberation often merges speakers into one.</p>
+<h3>Voice detection level</h3>
+<p>The threshold for judging silence. If it is too low, air-conditioning noise can prevent the silence timer from working.</p>
+<h2>Info tab</h2>
+<h3>Destination folder</h3>
+<p>Where minutes are saved automatically. The App creates its own folder inside the folder you choose. Exported files are never deleted automatically.</p>
+<h3>Saved files</h3>
+<p>Only files inside the folder created by the App can be listed, renamed, and deleted. Deletion cannot be undone.</p>
+<h3>Also export audio</h3>
+<p>Exports the m4a audio together with the minutes. File sizes become large.</p>
+<h3>Recordings stored in the app</h3>
+<p>Lists the audio and minutes kept after minutes were created. Use "Play" to listen again, "Recreate minutes" to transcribe the audio again and rebuild the minutes (cloud AI usage fees apply if a cloud AI is selected), and "View minutes" to read the saved minutes.</p>
+<h3>Delete audio automatically</h3>
+<p>Choose right after minutes are created, after 1 week, after 1 month, or never. The default is after 1 week. Minutes are never deleted automatically.</p>
+<h3>Terms, Privacy Policy, User Guide, Licenses</h3>
+<p>Available at any time.</p>
+<h3>Contact</h3>
+<p>Opens the contact form in your browser. Do not enter confidential information such as meeting audio, transcripts, minutes, or API keys.</p>
+<h2>Troubleshooting</h2>
+<ul>
+<li>Recording does not start: check the microphone permission. If the status stays at "Preparing", restart the App.</li>
+<li>Minutes are not created: with a cloud AI, check your API key and network; with local AI, check whether the model finished downloading.</li>
+<li>A previous recording is missing: check the recovery banner shown right after launch.</li>
+</ul>
+<footer>Provider: Masaya Sakuragi — For inquiries, use the <a href="https://forms.gle/EyrPEwhZBkD3KdHo6">contact form</a>.</footer>
+</body>
+</html>
