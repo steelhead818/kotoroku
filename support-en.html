@@ -34,7 +34,7 @@ footer { margin-top: 3em; font-size: 0.85em; opacity: 0.7; }
 <li>Recording starts only when you tap "Start recording". It never starts automatically upon detecting sound.</li>
 <li>It is your responsibility to inform participants that you are recording and to obtain their consent (Terms of Use, Article 4).</li>
 <li>Transcription runs on your device. Whether meeting data leaves the device depends on the summarization method you choose.</li>
-<li>Recorded audio stays in the App as the original even after minutes are created, and is deleted automatically after one week by default (you can change this in the Info tab). A discarded recording cannot be restored.</li>
+<li>If the recorded audio is in the App, you can use it to recreate the minutes. A discarded recording cannot be restored.</li>
 </ul>
 <h2>Home tab</h2>
 <h3>Start recording</h3>
@@ -52,26 +52,32 @@ footer { margin-top: 3em; font-size: 0.85em; opacity: 0.7; }
 <h3>Basic information dialog</h3>
 <p>Enter the title, location, and participants, then tap "Generate" to create the minutes. If you cancel, you are asked whether to discard the recording. A discarded recording cannot be restored.</p>
 <h3>Regenerate</h3>
-<p>Recreates the minutes with different basic information. If you use a cloud AI, each generation incurs AI usage fees.</p>
+<p>Recreates the minutes with different basic information. If you use another cloud AI, each generation incurs AI usage fees.</p>
 <h3>Share</h3>
 <p>Shares the minutes document and, depending on your setting, the audio. How the recipient handles them is your responsibility.</p>
 <h3>Recovery banner</h3>
-<p>Lets you recover a recording that ended abnormally last time. It cannot be used while recording or processing. Entries whose contents cannot be interpreted are shown in a state where they can be neither recovered nor discarded, as a safety measure.</p>
+<p>Lets you recover a recording that ended abnormally last time. It cannot be used while recording or processing. Entries whose contents cannot be interpreted are shown in a state where they can be neither recovered nor discarded, as a safety measure. Recovering also creates the minutes. If you use Apple's cloud or another cloud AI, meeting content is sent. With another cloud AI, usage fees may apply.</p>
+<h3>Importing from Hibine Lifelog</h3>
+<p>When you hand over a meeting from Hibine Lifelog, it is imported as a new meeting, then transcribed and turned into minutes. If you use Apple's cloud or another cloud AI, meeting content is sent. With another cloud AI, usage fees may apply.</p>
 <h2>AI tab</h2>
 <h3>Summarization engine</h3>
-<p>Choose "On-device", "Local AI", or "Cloud AI". If you choose a cloud AI, the full transcript is sent to the AI provider you selected.</p>
-<h3>On-device</h3>
-<p>A concise version produced by Apple's on-device AI. Nothing is sent externally. Location and participants are not inferred and are recorded as "unknown".</p>
+<p>Choose "Local AI" or "Cloud AI". Under Cloud AI, choose "Apple (PCC)" or "Other cloud AI". The full transcript is sent to Apple with Apple (PCC), or to the AI provider you selected with another cloud AI.</p>
 <h3>Local AI</h3>
-<p>Processing with Qwen3 or Gemma 3 on your device. Nothing is sent externally. Models are 1–3 GB, so downloading over Wi-Fi is recommended. This option is hidden on devices with limited memory.</p>
-<h3>Cloud AI</h3>
+<p>Processing with a model on your device. Nothing is sent externally. The default is “Qwen3.5 2B (recommended)”, with “Qwen3 1.7B (light)” on devices with less memory. Models are about 1–1.8 GB, so downloading over Wi-Fi is recommended. This option is hidden on devices with around 3 GB of memory. It does not guess the location or participants; they are recorded as “Unknown.”</p>
+<h3>Apple (PCC)</h3>
+<p>Creates minutes with Apple's cloud (Private Cloud Compute). No API key is needed. It requires iOS 27 or later and a device, language, and region that Apple's cloud supports. Apple sets a daily usage limit. It may not be able to create minutes for long meetings; when the App is displayed in English, the content is not split into parts. The recorded audio file itself is not sent. Before the first send, a confirmation screen shows what will be sent, and nothing is sent unless you agree. After you agree, the App sends without asking again. It asks again if you change to another method and come back, or after you withdraw your consent. Keep the App open until the minutes are ready.</p>
+<h3>Other cloud AI</h3>
 <p>Choose Gemini, ChatGPT, Claude, DeepSeek, or Custom. Retention periods and training-use conditions differ by provider. Be sure to read the notes on the selection screen. The recorded audio file itself is not sent.</p>
+<!-- cloud-send-inventory:start -->
+<h3>What is sent to another cloud AI</h3>
+<p>When you choose another cloud AI and generate minutes, your device sends the date and time the recording started; the full transcript; the title, location, and participants you entered; the speaker attribution; the body of the minutes template you selected; the app's built-in safety instructions and notes on how to read the data (the template body and the safety instructions are both fixed text bundled with the app); and your API key, for authentication. The recorded audio file itself is not sent. The first time you use a destination, the App shows the same list and asks for your confirmation before sending, and nothing is sent unless you agree. After you agree, it sends to that destination without asking again, even if you switch to another destination and come back. The App shows the confirmation before sending after you withdraw your consent, when you change to a provider, endpoint, or model you have not agreed to (for a custom AI, adding or removing the API key also counts), or when an app update changes what you are asked to agree to.</p>
+<!-- cloud-send-inventory:end -->
 <h3>API key</h3>
 <p>Stored in the device keychain. API keys are never sent over unencrypted HTTP connections.</p>
 <h3>Custom AI</h3>
 <p>Specify the endpoint URL and model ID. External URLs must use HTTPS. HTTP is limited to destinations on your local network. Because their data handling cannot be verified, do not send confidential information.</p>
-<h3>Custom instructions</h3>
-<p>Lets you edit the instruction text used for minutes generation. It does not apply to on-device or local AI.</p>
+<h3>Minutes templates</h3>
+<p>Pick one of the bundled templates and adjust parameters such as length. The instruction text itself is not editable. It does not apply to local AI.</p>
 <h3>Re-transcribe after stopping</h3>
 <p>Fills in gaps from the recorded file. Processing takes longer.</p>
 <h2>Sound tab</h2>
@@ -91,9 +97,7 @@ footer { margin-top: 3em; font-size: 0.85em; opacity: 0.7; }
 <h3>Also export audio</h3>
 <p>Exports the m4a audio together with the minutes. File sizes become large.</p>
 <h3>Recordings stored in the app</h3>
-<p>Lists the audio and minutes kept after minutes were created. Use "Play" to listen again, "Recreate minutes" to transcribe the audio again and rebuild the minutes (cloud AI usage fees apply if a cloud AI is selected), and "View minutes" to read the saved minutes.</p>
-<h3>Delete audio automatically</h3>
-<p>Choose right after minutes are created, after 1 week, after 1 month, or never. The default is after 1 week. Minutes are never deleted automatically.</p>
+<p>Lists the audio and minutes kept after minutes were created. Use "Play" to listen again, "Recreate minutes" to transcribe the audio again and rebuild the minutes (usage fees apply if another cloud AI is selected), and "View minutes" to read the saved minutes.</p>
 <h3>Terms, Privacy Policy, User Guide, Licenses</h3>
 <p>Available at any time.</p>
 <h3>Contact</h3>
@@ -101,7 +105,7 @@ footer { margin-top: 3em; font-size: 0.85em; opacity: 0.7; }
 <h2>Troubleshooting</h2>
 <ul>
 <li>Recording does not start: check the microphone permission. If the status stays at "Preparing", restart the App.</li>
-<li>Minutes are not created: with a cloud AI, check your API key and network; with local AI, check whether the model finished downloading.</li>
+<li>Minutes are not created: with another cloud AI, check your API key and network; with Apple (PCC), check your network, whether your device and language are supported, the daily limit, and the length of the meeting; with local AI, check whether the model finished downloading.</li>
 <li>A previous recording is missing: check the recovery banner shown right after launch.</li>
 </ul>
 <footer>Provider: Masaya Sakuragi — For inquiries, use the <a href="https://forms.gle/EyrPEwhZBkD3KdHo6">contact form</a>.</footer>

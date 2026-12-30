@@ -29,17 +29,18 @@ footer { margin-top: 3em; font-size: 0.85em; opacity: 0.7; }
 <nav><a href="./index-en.html">Home</a><a href="./privacy-en.html">Privacy Policy</a><a href="./terms-en.html">Terms of Use</a><a href="./support-en.html">Support</a><a href="./licenses-en.html">Licenses</a><a href="./index.html">日本語</a></nav>
 <h1>KotoRoku Privacy Policy</h1>
 <p>Effective date: July 27, 2026</p>
-<p>Last updated: July 27, 2026</p>
+<p>Last updated: December 30, 2026</p>
 <p>Masaya Sakuragi, an individual developer (the "Provider"), sets out below how user information is handled in "KotoRoku" (the "App"), an application for iPhone and iPad.</p>
 <h2>1. Basic policy</h2>
 <p>The App supports recording, transcription, summarization, and minutes creation for meetings and other conversations.</p>
 <p>The Provider does not operate any server that receives or stores meeting data. The App never sends meeting audio, transcripts, or minutes to the Provider.</p>
 <p>Recording starts only when you perform the record action. The App does not start recording automatically upon detecting sound. While recording, that fact is shown on screen.</p>
-<p>Transcription is performed on your device using Apple's speech recognition.</p>
-<p>You choose one of three ways for summaries and minutes to be produced. Whether meeting data leaves your device, and where it goes, depends on your choice.</p>
-<p>1. On-device (Apple's on-device AI)</p>
-<p>2. Local AI (a model downloaded to your device)</p>
-<p>3. Cloud AI (the API of an AI provider you select)</p>
+<p>Transcription is performed on your device, using Apple's speech recognition and a speech recognition model bundled with the App (Whisper).</p>
+<p>You choose one of the following three ways to create summaries and minutes. Whether meeting data leaves your device, and where it is sent, depends on the method you choose.</p>
+<p>1. Local AI (a model downloaded to your device)</p>
+<p>2. Apple's cloud (Private Cloud Compute, provided by Apple; shown in the App as "Apple (PCC)")</p>
+<p>3. Cloud AI (the API of an AI provider you select; shown in the App as "Other cloud AI")</p>
+<p>On devices that can use Apple's cloud, it may be the initial setting. Even then, no meeting data is sent until you agree. You can change the method at any time in the "AI" tab.</p>
 <h2>2. Information the App handles</h2>
 <p>The App may handle the following information in order to provide its functions.</p>
 <p>1. Audio recordings of meetings and other conversations</p>
@@ -50,7 +51,7 @@ footer { margin-top: 3em; font-size: 0.85em; opacity: 0.7; }
 <p>6. The endpoint URL and model ID of a custom AI you configured</p>
 <p>7. API keys and other credentials you entered</p>
 <p>8. The location of the destination folder you selected and access rights to that folder</p>
-<p>9. The minutes-generation instruction text you edited (custom instructions)</p>
+<p>9. The body of the minutes template you selected (fixed text bundled with the app; it contains nothing you wrote)</p>
 <p>10. Processing-state records used to recover incomplete recordings</p>
 <p>11. Statistics provided by Apple, such as number of users, installs, and crash reports</p>
 <p>12. Information you submit through the contact form</p>
@@ -65,23 +66,27 @@ footer { margin-top: 3em; font-size: 0.85em; opacity: 0.7; }
 <p>6. Fixing defects, improving quality, and understanding usage of the App</p>
 <p>7. Responding to your inquiries</p>
 <p>The Provider does not use meeting data for advertising, user profiling, or training AI models of its own.</p>
-<h2>4. On-device processing (on-device AI and local AI)</h2>
-<p>If you select on-device or local AI, meeting data is processed on your device and is not sent outside the device for summarization or minutes creation.</p>
-<p>On-device processing uses the AI features Apple provides on the device. This processing is completed on the device.</p>
-<p>Local AI uses a model you select (Qwen3, Gemma 3, or a model you specify) that is downloaded to your device. Downloading a model involves communication with the model distribution site (Hugging Face). This communication does not include meeting audio, transcripts, or minutes.</p>
+<h2>4. On-device processing (local AI)</h2>
+<p>If you select local AI, meeting data is processed on your device and is not sent outside the device for summarization or minutes creation.</p>
+<p>Local AI uses a model provided by the App (Qwen3.5 2B or Qwen3 1.7B) that is downloaded to your device. Downloading a model involves communication with the model distribution site (Hugging Face). This communication does not include meeting audio, transcripts, or minutes.</p>
+<p>The App also automatically downloads models for telling speakers apart from the same model distribution site (Hugging Face), when they are not yet on your device or when the models on your device cannot be loaded. This happens when preparing to record, and may also happen after you stop recording, when you recreate minutes from a saved recording, when you recover an unfinished recording, or when a meeting handed over from Hibine Lifelog is imported. This communication does not include meeting audio, transcripts, or minutes either.</p>
 <p>Models used for local AI are subject to the licenses and conditions of use (including prohibited uses) set by their respective rights holders. The applicable licenses are listed in the "Info" tab of the App.</p>
 <p>Communication that does not include meeting data may also occur, for example to obtain models, to use Apple services, or to update the App.</p>
 <h2>5. Transmission to cloud AI</h2>
-<p>If you select a cloud AI service and run minutes generation, the following information is sent directly from your device to the cloud AI you selected.</p>
+<p>When you have selected a cloud AI service, agreed to send to that destination, and minutes are created, the following information is sent directly from your device to the cloud AI you selected.</p>
+<!-- cloud-send-inventory:start -->
 <ul>
+<li>The date and time the recording started</li>
 <li>The full transcript</li>
 <li>The meeting title, location, and participant names you entered</li>
 <li>Speaker attribution for each utterance</li>
-<li>The minutes-generation instruction text you edited (custom instructions)</li>
+<li>The body of the minutes template you selected (fixed text bundled with the app; it contains nothing you wrote)</li>
+<li>The app's built-in safety instructions and notes on how to read the data (fixed text bundled with the app)</li>
 <li>Your API key, for authentication</li>
 </ul>
+<!-- cloud-send-inventory:end -->
 <p>The recorded audio file itself is not sent to the cloud AI.</p>
-<p>This information is sent from your device directly to the AI provider, without passing through any server of the Provider. It is sent only when you have selected a cloud AI and run generation.</p>
+<p>This information is sent from your device directly to the AI provider, without passing through any server of the Provider. It is sent only when minutes are created, after you have selected a cloud AI and agreed to send to that destination. Minutes are created when you tap "Generate", when you recreate them from a saved recording, when you recover an unfinished recording, and when a meeting handed over from Hibine Lifelog is imported.</p>
 <p>The cloud AI services available in the App are as follows.</p>
 <ul>
 <li>Gemini API provided by Google</li>
@@ -98,11 +103,25 @@ footer { margin-top: 3em; font-size: 0.85em; opacity: 0.7; }
 <li>DeepSeek: <a href="https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html">Privacy Policy</a></li>
 <li>Custom AI: the terms set by the operator of the destination you specify</li>
 </ul>
-<p>Before sending to a cloud AI, the App displays the provider name, the destination host name, and the types of information to be sent, and obtains your consent. You can withdraw consent at any time from the "AI" tab. If you change the destination, consent is obtained again.</p>
+<p>Before sending to a cloud AI destination you are using for the first time, the App displays the provider name, the destination host name, and the types of information to be sent, and obtains your consent. After you agree, the App sends to that destination without asking again, even if you switch to another destination and come back. You can withdraw consent at any time from the "AI" tab. The App displays the confirmation and obtains your consent before sending after you withdraw consent, when you change to a provider, endpoint, or model you have not agreed to (for a custom AI, adding or removing the API key also counts), or when an app update changes what you are asked to agree to.</p>
+<h3>Transmission to Apple's cloud</h3>
+<p>When you have selected Apple's cloud, agreed to send, and minutes are created, the following information is sent from your device to Apple's Private Cloud Compute.</p>
+<ul>
+<li>The date and time the recording started</li>
+<li>The full transcript</li>
+<li>The meeting title, location, and participant names you entered</li>
+<li>Speaker attribution for each utterance</li>
+<li>The body of the minutes template you selected (fixed text bundled with the app)</li>
+<li>The app's built-in safety instructions and notes on how to read the data and write the minutes (fixed text bundled with the app)</li>
+</ul>
+<p>The recorded audio file itself is not sent. No API key is used. This information does not pass through any server of the Provider. For long meetings, depending on the display language and on the template and length settings, the content may be sent in several parts. Minutes are created on the same occasions as for a cloud AI.</p>
+<p>Before sending to Apple's cloud for the first time, the App displays the types of information to be sent and obtains your consent. After you agree, the App sends without showing the confirmation again. The App shows the confirmation again before sending if you change to another method and come back to Apple's cloud, after you withdraw your consent, or when an app update changes what you are asked to agree to. You can withdraw consent at any time from the "AI" tab.</p>
+<p>Apple states that information processed in Private Cloud Compute is not stored and is not accessible to Apple. Apple also states that it may collect limited information, such as the approximate size of the request and response, which features are used, and how long processing takes. For details, see Apple's <a href="https://www.apple.com/legal/privacy/data/en/intelligence-engine/">Apple Intelligence &amp; Privacy</a>. These statements describe Apple Intelligence as a whole and do not specifically address use from another developer's app, such as this App. The Provider does not control or guarantee how Apple handles information.</p>
 <h2>6. AI training and human review</h2>
 <p>The Provider does not use meeting data or generated results to train AI models of its own, and the Provider does not review the content of meeting data.</p>
 <p>Whether a cloud AI provider uses input data or generated results for AI training, quality improvement, safety review, or other purposes depends on the service, whether it is a free or paid tier, the contract, and account settings. On free tiers, inputs and outputs may be used to improve the service and may be reviewed by the provider's personnel.</p>
 <p>Employees, contractors, or others engaged by a cloud AI provider may review input data or generated results for safety review, quality control, legal compliance, or other purposes.</p>
+<p>For Apple's cloud, please refer to the information Apple publishes on whether data is used for AI training and whether people may review it.</p>
 <p>On the cloud AI selection screen, the App displays notes on each provider's data handling (whether data is used for training, retention, processing countries, age requirements, and similar). Please review the provider's current terms before selecting a cloud AI.</p>
 <h2>7. Connecting to a custom AI</h2>
 <p>For a custom AI on the internet or otherwise outside your local network, the App permits HTTPS connections only.</p>
@@ -113,20 +132,25 @@ footer { margin-top: 3em; font-size: 0.85em; opacity: 0.7; }
 <li>A host name given as a numeric IP address that cannot be determined to be in a local range</li>
 <li>A redirect target that does not meet the criteria above</li>
 </ul>
-<p>HTTP traffic is not encrypted and may be intercepted or altered by third parties on the same network. When an unencrypted destination is used, the App shows that fact and the host name before sending. Use HTTP connections only on local networks and destinations you trust.</p>
+<p>HTTP traffic is not encrypted and may be intercepted or altered by third parties on the same network. When an unencrypted destination is used, the App shows that fact and the host name on the confirmation screen that asks for your consent. Use HTTP connections only on local networks and destinations you trust.</p>
 <p>When you use a custom AI, the handling of data, retention period, processing country, use for AI training, and human review are determined by the operator of the destination you specify. The Provider does not control or guarantee how that operator handles information.</p>
 <h2>8. Handling of API keys</h2>
 <p>API keys and other credentials you enter are used to authenticate and connect to the corresponding AI service.</p>
-<p>API keys are stored in the device keychain (the credential storage provided by iOS). They are not included in ordinary settings (UserDefaults), logs, exported files, or device backups.</p>
+<p>API keys are stored in the device keychain (the credential storage provided by iOS) in a form that can be used only on this device. They are not included in ordinary settings (UserDefaults), logs, or exported files. They are not synced through iCloud Keychain and are not transferred to another device through a backup.</p>
 <p>The Provider does not send or store API keys on any server of its own. API keys are not sent to third parties except as required to authenticate with the corresponding AI service. API keys are never sent over unencrypted HTTP connections.</p>
 <p>You are responsible for managing your API keys in accordance with the conditions set by their issuer.</p>
 <h2>9. Storage and deletion inside the App</h2>
 <p>The App stores recorded audio in a private storage area on your device. This audio is retained on the device as the original even after minutes have been created. Minutes that are created are also saved in the private storage area. This is so that a recording is not lost if export or sharing fails, or if the App terminates abnormally.</p>
+<p>When meeting audio that you hand over from Hibine Lifelog is imported, the App stores it as a new recording in the private storage area on your device. The audio file contains the meeting identifier assigned by Hibine Lifelog and the start and end date and time of the meeting.</p>
 <p>If a recording or its processing does not complete normally, the App presents it as a recovery candidate at the next launch and offers you the choice to recover or discard it. If you choose to discard, the audio is deleted from the private storage area. A discarded recording cannot be restored.</p>
-<p>Audio in the private storage area is deleted automatically after one week by default. You can change this period in the "Info" tab (right after minutes are created / after 1 week / after 1 month / never). Minutes are not subject to automatic deletion.</p>
+<p>The App does not provide a feature that automatically deletes audio and minutes in the private storage area after a retention period.</p>
 <p>Recordings and minutes retained in the private storage area can be reviewed, played back, and deleted from the "Info" tab of the App. You can also transcribe a stored recording again to recreate its minutes.</p>
 <p>Temporary files created for processing, sharing, or file creation (document files, audio for re-transcription, and similar) are deleted after they have served their purpose. If deletion does not complete because of abnormal termination of the device or App, operating system behavior, or other circumstances, temporary files older than a certain period are deleted at the next launch.</p>
-<p>Deleting the App from your device deletes all data stored in the private storage area, including recordings, minutes, settings, and API keys.</p>
+<p>Copies of files received from Hibine Lifelog are deleted when the import finishes or when the App does not import them. However, if deletion fails, or if the App closes before deleting it, the copy of a received file may remain in the private storage area. Such a copy is not covered by the deletion of temporary files at the next launch. Separately, if an import fails partway through, or the App closes during an import, working copies made for the import may remain. The App checks for these working copies and deletes them at the next or a later launch; they remain while the App cannot check or delete them.</p>
+<p>A file received from Hibine Lifelog may include a transcript created by Hibine Lifelog. The App does not extract this transcript and does not use it to create minutes. However, copies that remain as described above may contain this transcript together with the meeting audio.</p>
+<p>Direct handover from Hibine Lifelog to the App uses a shared storage area on your device that only these two apps use. A file placed in the shared area is deleted after the App imports it or does not import it, including when the import fails. However, a file that could not be deleted, or whose handover has not finished, may remain in the shared area. A remaining file may contain the meeting audio, the meeting identifier and date and time, and a transcript created by Hibine Lifelog. A record of the result is also kept in the shared area; it does not contain the meeting identifier, the meeting date and time, or audio. Even if you delete the App from your device, items in the shared area may remain while Hibine Lifelog is on the device.</p>
+<p>Only when "Diagnostic log" is on, the App writes the times each step starts and ends, durations, counts, error codes, the App version, and the device model and OS version, on this device and to a folder you choose (such as iCloud Drive). It includes no meeting titles, text, audio or names. The App does not send it to the developer automatically. Logs written to the folder you choose remain even if you delete the App.</p>
+<p>Deleting the App from your device deletes the data stored in the private storage area, including recordings, minutes, and settings. API keys may remain in the device keychain. To remove an API key, delete it with "Delete API Key" in the App before you delete the App.</p>
 <h2>10. Files you export</h2>
 <p>The following information you export as files is saved to the destination folder you specify.</p>
 <ul>
@@ -135,17 +159,20 @@ footer { margin-top: 3em; font-size: 0.85em; opacity: 0.7; }
 </ul>
 <p>These exported files are not deleted automatically by the App. You can delete them directly from the destination, or from the file list in the "Info" tab. The file list shows only files inside the folder that the App creates within your destination folder.</p>
 <p>If exported files are saved to iCloud Drive or another cloud storage service, the terms and privacy policy of that storage provider apply. Files sent using the share function are handled by the destination service and the recipient.</p>
+<p>If you export or share audio received from Hibine Lifelog, that file also contains the meeting identifier and the start and end date and time of the meeting.</p>
 <h2>11. Limits of deleting data on your device</h2>
 <p>Deleting the App or data on your device does not necessarily delete the following.</p>
 <p>1. Information contained in device or cloud storage backups</p>
 <p>2. Files you copied or shared elsewhere</p>
 <p>3. Information retained by cloud AI providers under their terms</p>
 <p>4. Information retained by the operator of a custom AI</p>
+<p>5. Limited usage information that Apple has collected under its policies</p>
 <p>To have information held by a cloud AI provider deleted, you must follow the procedure set by that provider.</p>
 <p>Because the Provider does not hold meeting data, the Provider cannot view, correct, or delete such data on behalf of a cloud AI provider.</p>
 <h2>12. Countries or regions of processing and storage</h2>
 <p>Files you export are saved to the device, folder, or cloud storage you select.</p>
-<p>When you use on-device or local AI, meeting data is processed on your device.</p>
+<p>When you use local AI, meeting data is processed on your device.</p>
+<p>When you use Apple's cloud, meeting data is processed on Apple's servers. It may be processed on servers outside Japan.</p>
 <p>When you use a cloud AI, meeting data may be processed or stored on servers outside Japan used by that AI provider. For specific countries or regions, please review the provider's current terms and privacy policy.</p>
 <p>For a custom AI, the countries of processing and storage are determined by the operator of the destination you specify.</p>
 <h2>13. Statistics provided by Apple</h2>

@@ -29,7 +29,7 @@ footer { margin-top: 3em; font-size: 0.85em; opacity: 0.7; }
 <nav><a href="./index-en.html">Home</a><a href="./privacy-en.html">Privacy Policy</a><a href="./terms-en.html">Terms of Use</a><a href="./support-en.html">Support</a><a href="./licenses-en.html">Licenses</a><a href="./index.html">日本語</a></nav>
 <h1>KotoRoku Terms of Use</h1>
 <p>Effective date: July 27, 2026</p>
-<p>Last updated: July 27, 2026</p>
+<p>Last updated: December 28, 2026</p>
 <p>These Terms of Use ("Terms") govern your use of "KotoRoku" (the "App"), an application for iPhone and iPad provided by Masaya Sakuragi, an individual developer (the "Provider"). By using the App, you agree to these Terms.</p>
 <h2>Article 1 (Application of these Terms)</h2>
 <p>1. These Terms apply to all matters between the Provider and the user relating to use of the App.</p>
@@ -42,8 +42,8 @@ footer { margin-top: 3em; font-size: 0.85em; opacity: 0.7; }
 <p>3. If you are a minor, you may use the App only with the consent of a parent or other legal guardian.</p>
 <h2>Article 3 (Functions of the App)</h2>
 <p>1. The App supports recording, transcription, summarization, and minutes creation for meetings and other conversations.</p>
-<p>2. Transcription is performed on your device using Apple's speech recognition.</p>
-<p>3. You choose how summaries and minutes are produced: "On-device", "Local AI", or "Cloud AI". With on-device and local AI, meeting data is processed on your device. With cloud AI, meeting data is sent directly from your device to the AI provider you select.</p>
+<p>2. Transcription is performed on your device using Apple's speech recognition and a speech recognition model bundled with the App (Whisper).</p>
+<p>3. You choose how summaries and minutes are produced: "Local AI", "Apple's cloud", or "Cloud AI". With local AI, meeting data is processed on your device. With Apple's cloud, meeting data is sent from your device to Apple's Private Cloud Compute. With cloud AI, meeting data is sent directly from your device to the AI provider you select.</p>
 <p>4. The Provider does not operate any server that receives or stores meeting data.</p>
 <p>5. The functions of the App, and the AI services and models it supports, may change without notice.</p>
 <h2>Article 4 (Your responsibilities when recording)</h2>
@@ -54,10 +54,13 @@ footer { margin-top: 3em; font-size: 0.85em; opacity: 0.7; }
 <p>5. The Provider bears no responsibility for your recording activities or your handling of meeting data.</p>
 <h2>Article 5 (Use of cloud AI)</h2>
 <p>1. When you use a cloud AI service, the contract between you and that AI provider, and that provider's terms and policies, apply. The Provider is not a party to that contract.</p>
-<p>2. When you use a cloud AI service, the full transcript, the meeting title, location, and participant names you entered, the speaker attribution, and any instruction text you edited are sent to that AI provider. The recorded audio file itself is not sent.</p>
+<!-- cloud-send-inventory:start -->
+<p>2. When you use a cloud AI service, the following are sent to that AI provider: the date and time the recording started; the full transcript; the meeting title, location, and participant names you entered; the speaker attribution; the body of the minutes template you selected (fixed text bundled with the app); the app's built-in safety instructions and notes on how to read the data (fixed text bundled with the app); and your API key, for authentication. The recorded audio file itself is not sent.</p>
+<!-- cloud-send-inventory:end -->
 <p>3. Retention periods, whether inputs are used for AI training, whether humans may review them, and the countries where processing occurs differ by AI provider. Review the information shown by the App before sending, and the provider's current terms and policies, before using the service.</p>
 <p>4. Any fees for using a cloud AI service (API usage fees) are payable by you to that AI provider. The Provider does not bear them.</p>
 <p>5. The Provider is not responsible for the content, quality, availability, pricing changes, or discontinuation of services offered by AI providers.</p>
+<p>6. When you use Apple's cloud, the information listed in paragraph 2, except the API key, is sent to Apple, together with the App's own text on how to write the minutes. Apple's cloud may be unavailable when you reach a usage limit set by Apple, or when your device, OS, language, or region is not supported. The provisions on AI providers in paragraphs 1 and 3 through 5 do not apply to Apple's cloud. How information is handled in Apple's cloud is described in the Privacy Policy. The Provider is not responsible for changes in the content, quality, availability, or terms of Apple's cloud.</p>
 <h2>Article 6 (Management of API keys)</h2>
 <p>1. You are responsible for managing your API keys and other credentials.</p>
 <p>2. The App stores API keys in the device keychain and uses them only to authenticate with the corresponding AI service. They are never sent to or stored on any server operated by the Provider.</p>
@@ -70,7 +73,7 @@ footer { margin-top: 3em; font-size: 0.85em; opacity: 0.7; }
 <h2>Article 8 (Storage and deletion of data)</h2>
 <p>1. Temporary files created by the App for processing, sharing, or file creation are deleted after they have served their purpose. If deletion does not complete, it is performed at the next launch or another appropriate time.</p>
 <p>2. Files you export to your destination folder (minutes and audio) are not deleted automatically by the App. You manage and delete them yourself as needed.</p>
-<p>3. Recorded audio is retained in the App's private storage area on your device and is deleted automatically after one week by default. You can change the retention period in the "Info" tab. Minutes are not subject to automatic deletion and are retained until you delete them. Deleting the App from your device deletes all data in that area.</p>
+<p>3. Recorded audio and the minutes you create are stored in the App's private storage area on your device. Deleting the App from your device deletes all data in that area.</p>
 <p>4. Retained audio can be played back from the "Info" tab, and can be transcribed again to recreate its minutes.</p>
 <p>5. A recording you choose to discard cannot be restored.</p>
 <p>6. The Provider does not back up your data. You are responsible for preserving any data you need.</p>
@@ -88,7 +91,7 @@ footer { margin-top: 3em; font-size: 0.85em; opacity: 0.7; }
 <p>2. The Provider grants you a non-transferable, non-exclusive right to use the App in accordance with these Terms and the Standard EULA.</p>
 <p>3. Rights in the audio you record, the transcripts, the information you enter, and the minutes generated belong to you or the respective rights holders. The Provider claims no rights in them.</p>
 <p>4. The App uses open source software provided by third parties. Each is subject to the license set by its rights holder.</p>
-<p>5. AI models used for local AI (including Qwen, Gemma, and any model you specify) are subject to the licenses and prohibited-use policies set by their respective rights holders. You must comply with those conditions. The applicable licenses are listed in the "Info" tab of the App.</p>
+<p>5. AI models used for local AI (including Qwen) are subject to the licenses and prohibited-use policies set by their respective rights holders. You must comply with those conditions. The applicable licenses are listed in the "Info" tab of the App.</p>
 <h2>Article 11 (Accuracy of generated content)</h2>
 <p>1. Transcripts and AI-generated summaries and minutes may contain errors, omissions, or statements that differ from the facts.</p>
 <p>2. You must review the generated content yourself and make any necessary corrections before relying on it.</p>
