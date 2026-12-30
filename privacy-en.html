@@ -29,7 +29,7 @@ footer { margin-top: 3em; font-size: 0.85em; opacity: 0.7; }
 <nav><a href="./index-en.html">Home</a><a href="./privacy-en.html">Privacy Policy</a><a href="./terms-en.html">Terms of Use</a><a href="./support-en.html">Support</a><a href="./licenses-en.html">Licenses</a><a href="./index.html">日本語</a></nav>
 <h1>KotoRoku Privacy Policy</h1>
 <p>Effective date: July 27, 2026</p>
-<p>Last updated: December 30, 2026</p>
+<p>Last updated: December 31, 2026</p>
 <p>Masaya Sakuragi, an individual developer (the "Provider"), sets out below how user information is handled in "KotoRoku" (the "App"), an application for iPhone and iPad.</p>
 <h2>1. Basic policy</h2>
 <p>The App supports recording, transcription, summarization, and minutes creation for meetings and other conversations.</p>
@@ -65,6 +65,7 @@ footer { margin-top: 3em; font-size: 0.85em; opacity: 0.7; }
 <p>5. Recovering recordings or processing that did not complete</p>
 <p>6. Fixing defects, improving quality, and understanding usage of the App</p>
 <p>7. Responding to your inquiries</p>
+<p>8. Handing over meetings and minutes between the App and Hibine Lifelog at your request</p>
 <p>The Provider does not use meeting data for advertising, user profiling, or training AI models of its own.</p>
 <h2>4. On-device processing (local AI)</h2>
 <p>If you select local AI, meeting data is processed on your device and is not sent outside the device for summarization or minutes creation.</p>
@@ -87,6 +88,7 @@ footer { margin-top: 3em; font-size: 0.85em; opacity: 0.7; }
 <!-- cloud-send-inventory:end -->
 <p>The recorded audio file itself is not sent to the cloud AI.</p>
 <p>This information is sent from your device directly to the AI provider, without passing through any server of the Provider. It is sent only when minutes are created, after you have selected a cloud AI and agreed to send to that destination. Minutes are created when you tap "Generate", when you recreate them from a saved recording, when you recover an unfinished recording, and when a meeting handed over from Hibine Lifelog is imported.</p>
+<p>To check which models are available, the App may retrieve the list of models from that cloud AI after it has sent information to create minutes. This request includes your API key and does not include any meeting content.</p>
 <p>The cloud AI services available in the App are as follows.</p>
 <ul>
 <li>Gemini API provided by Google</li>
@@ -149,6 +151,8 @@ footer { margin-top: 3em; font-size: 0.85em; opacity: 0.7; }
 <p>Copies of files received from Hibine Lifelog are deleted when the import finishes or when the App does not import them. However, if deletion fails, or if the App closes before deleting it, the copy of a received file may remain in the private storage area. Such a copy is not covered by the deletion of temporary files at the next launch. Separately, if an import fails partway through, or the App closes during an import, working copies made for the import may remain. The App checks for these working copies and deletes them at the next or a later launch; they remain while the App cannot check or delete them.</p>
 <p>A file received from Hibine Lifelog may include a transcript created by Hibine Lifelog. The App does not extract this transcript and does not use it to create minutes. However, copies that remain as described above may contain this transcript together with the meeting audio.</p>
 <p>Direct handover from Hibine Lifelog to the App uses a shared storage area on your device that only these two apps use. A file placed in the shared area is deleted after the App imports it or does not import it, including when the import fails. However, a file that could not be deleted, or whose handover has not finished, may remain in the shared area. A remaining file may contain the meeting audio, the meeting identifier and date and time, and a transcript created by Hibine Lifelog. A record of the result is also kept in the shared area; it does not contain the meeting identifier, the meeting date and time, or audio. Even if you delete the App from your device, items in the shared area may remain while Hibine Lifelog is on the device.</p>
+<p>Only when you tap "Send to Hibine Lifelog and Open", the App hands over a copy of the minutes of a meeting received from Hibine Lifelog, through the shared area described above. The App hands over the body of the minutes (which may include the location, participant names, speakers, the type and provider of the AI used, the creation date and time, and a record of lines removed from the body, as well as the full transcript if one is attached), the title of the minutes, the identifiers of the meeting and the minutes, the start and end date and time of the meeting, the template name and identifier, the date and time the minutes were saved, the date and time of sending, the name and version of the App, and control information used for the handover, such as a delivery number. The meeting audio is not handed over. The App does not send the minutes off your device in this handover.</p>
+<p>A copy that Hibine Lifelog accepts is stored by Hibine Lifelog and handled under its own privacy policy. Deleting the minutes in the App does not delete the copy in Hibine Lifelog or a copy remaining in the shared area. The copy placed in the shared area is excluded from device backups, and Hibine Lifelog deletes it after saving it. If Hibine Lifelog cannot be opened, the App deletes the copy right away. A copy still in the shared area is deleted when the App comes to the foreground more than 24 hours after it was placed. However, a copy that could not be deleted may remain in the shared area.</p>
 <p>Only when "Diagnostic log" is on, the App writes the times each step starts and ends, durations, counts, error codes, the App version, and the device model and OS version, on this device and to a folder you choose (such as iCloud Drive). It includes no meeting titles, text, audio or names. The App does not send it to the developer automatically. Logs written to the folder you choose remain even if you delete the App.</p>
 <p>Deleting the App from your device deletes the data stored in the private storage area, including recordings, minutes, and settings. API keys may remain in the device keychain. To remove an API key, delete it with "Delete API Key" in the App before you delete the App.</p>
 <h2>10. Files you export</h2>
@@ -167,6 +171,7 @@ footer { margin-top: 3em; font-size: 0.85em; opacity: 0.7; }
 <p>3. Information retained by cloud AI providers under their terms</p>
 <p>4. Information retained by the operator of a custom AI</p>
 <p>5. Limited usage information that Apple has collected under its policies</p>
+<p>6. Copies of minutes handed over to Hibine Lifelog</p>
 <p>To have information held by a cloud AI provider deleted, you must follow the procedure set by that provider.</p>
 <p>Because the Provider does not hold meeting data, the Provider cannot view, correct, or delete such data on behalf of a cloud AI provider.</p>
 <h2>12. Countries or regions of processing and storage</h2>
@@ -187,7 +192,7 @@ footer { margin-top: 3em; font-size: 0.85em; opacity: 0.7; }
 <p>Please do not include meeting audio, transcripts, minutes, API keys, or other confidential information in your inquiry.</p>
 <h2>15. Security measures</h2>
 <p>The Provider endeavors to take reasonable security measures to prevent leakage, loss, damage, and unauthorized access with respect to information handled by the App.</p>
-<p>Meeting data is stored in the App's private storage area on the device and is isolated from other apps by the protections of iOS. API keys are stored in the device keychain.</p>
+<p>Meeting data is stored in the App's private storage area on the device and is isolated from other apps by the protections of iOS. However, data placed in the shared area used for handover with Hibine Lifelog can also be read by Hibine Lifelog. API keys are stored in the device keychain.</p>
 <p>HTTPS is used in principle for external connections over the internet. HTTP connections may be used only when you connect to a custom AI on your local network.</p>
 <p>No guarantee of complete security can be given for internet communication or electronic storage.</p>
 <h2>16. Changes to this Policy</h2>
